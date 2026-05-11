@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/07/schema#",
+  "compilerOptions": {
+    "lib": ["ES2022"],
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "jsx": "react-jsx",
+    "target": "ES2022",
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "declaration": true
+  },
+  "include": ["src/**/*", "env.d.ts"]
+}
